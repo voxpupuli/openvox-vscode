@@ -218,7 +218,7 @@
     "package": "npm run build && vsce package"
   },
   "openvoxDependencies": {
-    "openvox-editor-services": "4.0.1"
+    "openvox-editor-services": "4.0.3"
   },
   "dependencies": {
     "vscode-languageclient": "^11.0.0"
